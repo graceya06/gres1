@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graceya Reyvanita — Portofolio</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <!-- WELCOME OVERLAY (Modal) -->
+    <div id="welcomeModal" class="welcome-modal active">
+        <div class="welcome-content">
+            <h1 id="welcomeName" style="margin:0;"></h1>
+            <p id="welcomeRole" style="margin-top:6px;"></p>
+            <button onclick="revealProfile()" class="btn primary">Mulai</button>
+            <p id="welcomeMessage" style="margin-top:12px;opacity:0;transition:opacity 0.6s ease;"></p>
+        </div>
+    </div>
+
+    <header class="site-header" id="siteHeader" style="opacity:0;pointer-events:none;">
+        <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;">
+            <a class="logo" href="#">Graceya Reyvanita</a>
+            <nav class="top-nav">
+                <a href="#about">Tentang</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#projects">Proyek</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap" id="mainContent" style="opacity:0;pointer-events:none;">
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <img class="profile-photo" src="assets/profile.svg" alt="Foto profil Graceya">
+            <div class="hero-body">
+                <h1>Graceya Reyvanita</h1>
+                <h2 style="margin:0; font-size:1.1rem; color:#dfe9ff; font-weight:500;">Digital Marketing Specialist</h2>
+                <p class="lead">Saya adalah seorang digital marketer berusia 20 tahun yang passionate tentang strategi konten, branding, dan engagement media sosial. Saya juga menjual handmade keychains dengan koleksi warna-warni yang ceria.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#contact">Hubungi Saya</a>
+                    <a class="btn outline" href="#projects">Lihat Proyek</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about">
+            <h2>Tentang Saya</h2>
+            <p>Halo! Saya Graceya Reyvanita, seorang digital marketer muda berusia 20 tahun yang passionate tentang menciptakan strategi pemasaran yang inovatif dan engaging. Saya percaya bahwa setiap brand memiliki cerita unik yang perlu diceritakan dengan cara yang autentik dan menarik kepada audience yang tepat.</p>
+            
+            <p>Sejak memulai perjalanan saya di dunia digital marketing, saya telah mengembangkan keahlian dalam mengelola kampanye media sosial, menciptakan konten yang viral, dan membangun komunitas online yang loyal. Saya senang menganalisis data, memahami perilaku konsumen, dan mengoptimalkan strategi untuk hasil maksimal.</p>
+            
+            <p>Selain dunia digital marketing, saya juga adalah seorang entrepreneur muda yang memiliki passion untuk crafting. Saya membuat dan menjual gantungan kunci fuzzy wire handmade dalam berbagai bentuk dan warna cerah. Setiap piece adalah karya seni mini yang dirancang dengan detail dan cinta.</p>
+            
+            <p><strong>Umur:</strong> 20 tahun | <strong>Lokasi:</strong> Indonesia | <strong>Status:</strong> Freelance Digital Marketer & Entrepreneur | <strong>Passion:</strong> Marketing, Content Creation, Design, Crafting, dan Community Building</p>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="experience">
+            <h2>Pengalaman Saya</h2>
+            
+            <div class="experience-item">
+                <h3>Pipo Pipo — Founder & Digital Marketer</h3>
+                <p class="role">Full-Time Entrepreneur (2024 - Sekarang)</p>
+                <p class="duration">Durasi: 1 tahun</p>
+                <p>Memulai brand Pipo Pipo sebagai usaha samping yang kini berkembang menjadi full-time business. Mengelola semua aspek digital marketing termasuk social media strategy, content creation, dan customer engagement. Berhasil meningkatkan followers dari 500 menjadi 5000+ dalam 3 bulan pertama melalui konten konsisten dan community management yang kuat.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Freelance Social Media Consultant</h3>
+                <p class="role">Independent Consultant (2023 - Sekarang)</p>
+                <p class="duration">2+ tahun pengalaman</p>
+                <p>Membantu berbagai brand lokal mengembangkan strategi media sosial dan meningkatkan engagement. Menangani brand voice development, campaign planning, content calendar management, dan analytics reporting. Klien melaporkan peningkatan engagement rate hingga 150% setelah implementasi strategi.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Content Creator & Influencer</h3>
+                <p class="role">Self-Employed (2022 - Sekarang)</p>
+                <p class="duration">3+ tahun</p>
+                <p>Membuat konten berkualitas tinggi di Instagram, TikTok, dan platform lainnya. Mempelajari tren terkini, algoritma platform, dan best practices dalam content creation. Berkolaborasi dengan berbagai brand untuk influencer marketing campaigns yang mencapai jutaan impressions.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Belajar & Mengembangkan Skill</h3>
+                <p class="role">Self-Learning Journey (2021 - Sekarang)</p>
+                <p class="duration">Ongoing</p>
+                <p>Terus belajar melalui online courses, webinar, dan praktik langsung di dunia digital marketing. Menguasai tools seperti Canva, Adobe Creative Suite (basic), Meta Business Suite, Google Analytics, dan berbagai social media management tools. Selalu mengikuti perkembangan tren marketing dan teknologi terbaru.</p>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills">
+            <h2>Keahlian & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>📱 Social Media Strategy</h3>
+                    <p>Merancang dan mengeksekusi strategi media sosial yang komprehensif. Analisis kompetitor, audience research, dan platform selection untuk hasil maksimal. Pengalaman di Instagram, TikTok, Facebook, dan platform lainnya.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>✍️ Content Creation</h3>
+                    <p>Membuat konten berkualitas tinggi yang engaging dan shareable. Caption writing dengan storytelling yang kuat, visual content planning, dan hashtag strategy yang tepat untuk meningkatkan reach dan visibility.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>📊 Analytics & Reporting</h3>
+                    <p>Menganalisis data performa kampanye menggunakan Google Analytics, Meta Business Suite, dan tools lainnya. Membuat laporan yang actionable dan memberikan insights untuk optimasi strategi berkelanjutan.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🎨 Design & Branding</h3>
+                    <p>Memahami prinsip desain, brand identity, color psychology, dan visual consistency. Menggunakan Canva dan tools desain lainnya untuk membuat visual assets yang menarik dan on-brand.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🤝 Community Management</h3>
+                    <p>Membangun dan mengelola komunitas online yang engaged dan loyal. Responding to comments, managing feedback, handling customer service dengan profesional, dan fostering positive brand relationships.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🎯 Campaign Planning & Execution</h3>
+                    <p>Merancang kampanye marketing dari konsep hingga eksekusi. Content calendar management, timeline planning, budget optimization, dan tracking KPIs untuk memastikan campaign success.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects">
+            <h2>Proyek & Karya Saya</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Pipo Pipo Brand Growth</h3>
+                    <p class="project-role">Digital Marketing Strategy & Execution</p>
+                    <p class="project-desc">Membangun brand Pipo Pipo dari nol menjadi brand keychains yang dikenal di Indonesia. Mengelola seluruh strategi digital marketing, content creation, dan community building di semua platform media sosial.</p>
+                    <div class="project-result">
+                        <strong>Hasil:</strong> Pertumbuhan followers dari 500 menjadi 5000+ dalam 3 bulan, engagement rate 8.5%, dan 200+ organic sales per bulan.
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Viral Campaign #ColorfulKeychains</h3>
+                    <p class="project-role">Campaign Strategy & Content Creator</p>
+                    <p class="project-desc">Merancang dan melaksanakan hashtag campaign yang menciptakan buzz di social media. Menggunakan user-generated content strategy untuk meningkatkan brand awareness dan community engagement secara eksponensial.</p>
+                    <div class="project-result">
+                        <strong>Hasil:</strong> 50K+ impressions, 2000+ posts dengan hashtag, viral reach, dan brand mention yang organic.
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>E-Commerce Social Media Optimization</h3>
+                    <p class="project-role">Social Media Consultant & Content Strategist</p>
+                    <p class="project-desc">Mengoptimalkan kehadiran media sosial untuk 3 brand e-commerce lokal. Menciptakan content calendar, visual guidelines, dan posting strategy yang meningkatkan conversion dan customer loyalty.</p>
+                    <div class="project-result">
+                        <strong>Hasil:</strong> Peningkatan engagement 150%, conversion rate 5.2%, dan customer retention rate 65%.
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Influencer Collaboration Campaign</h3>
+                    <p class="project-role">Campaign Manager & Liaison</p>
+                    <p class="project-desc">Mengelola kolaborasi dengan 5+ micro-influencers untuk product launch Pipo Pipo. Membuat brief kreatif, monitoring performance, dan mengukur ROI dari setiap influencer partnership.</p>
+                    <div class="project-result">
+                        <strong>Hasil:</strong> 200+ organic sales, 30K+ reach per influencer, dan cost per acquisition 40% lebih rendah dari paid ads.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-card">
+            <h2>Hubungi Saya</h2>
+            <p>Tertarik berkolaborasi, membuat custom order, atau butuh konsultasi marketing? Silakan hubungi saya via email atau WhatsApp!</p>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:graceya.reyvanita@email.com">graceya.reyvanita@email.com</a></li>
+                <li><strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></li>
+                <li><strong>Instagram:</strong> <a href="https://instagram.com/graceya.reyvanita" target="_blank" rel="noopener">@graceya.reyvanita</a></li>
+            </ul>
+        </section>
+
+        <footer class="site-footer">
+            <div class="wrap">© 2025 Graceya Reyvanita — Digital Marketer & Keychain Artist</div>
+        </footer>
+    </main>
+
+    <!-- JS -->
+    <script src="js.js"></script>
+</body>
+</html>
